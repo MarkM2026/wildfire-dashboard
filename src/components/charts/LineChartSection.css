@@ -1,0 +1,96 @@
+.chart-card {
+  margin-top: 24px;
+  overflow: hidden;
+}
+
+.chart-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.year-filter-scroll {
+  overflow-x: auto;
+  margin-bottom: 20px;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.year-filter-scroll::-webkit-scrollbar {
+  height: 3px;
+}
+
+.year-filter {
+  display: flex;
+  gap: 6px;
+  min-width: max-content;
+}
+
+.chart-container {
+  margin-top: 4px;
+}
+
+/* Custom tooltip */
+.chart-tooltip {
+  background: var(--tooltip-bg);
+  border: 1px solid var(--tooltip-border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  box-shadow: var(--shadow-md);
+  font-family: var(--font-body);
+  min-width: 180px;
+  max-width: 220px;
+  pointer-events: none;
+}
+
+.chart-tooltip__header {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Scrollable list inside tooltip — scroll happens here, not the page */
+.chart-tooltip__list {
+  max-height: 260px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.chart-tooltip__list::-webkit-scrollbar { width: 3px; }
+.chart-tooltip__list::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+.chart-tooltip__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+}
+
+.chart-tooltip__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.chart-tooltip__year {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  min-width: 36px;
+}
+
+.chart-tooltip__val {
+  font-size: 0.8125rem;
+  color: var(--text-primary);
+  margin-left: auto;
+  font-weight: 500;
+}
