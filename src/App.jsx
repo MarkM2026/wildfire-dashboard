@@ -5,6 +5,7 @@ import LineChartSection from './components/charts/LineChartSection'
 import BarChartSection from './components/charts/BarChartSection'
 import PieChartSection from './components/charts/PieChartSection'
 import CsvExportSection from './components/CsvExportSection'
+import LiveFireSection from './components/LiveFireSection'
 import ArticleSection from './components/ArticleSection'
 import Footer from './components/Footer'
 import './styles/App.css'
@@ -38,6 +39,9 @@ export default function App() {
             </div>
             <div className="charts-grid__half">
               <PieChartSection />
+            </div>
+            <div className="charts-grid__full">
+              <LiveFireSection />
             </div>
             <div className="charts-grid__full">
               <ArticleSection />
