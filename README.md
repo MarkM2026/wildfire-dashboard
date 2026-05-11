@@ -4,7 +4,7 @@ A modern SaaS-style data visualization dashboard tracking global wildfire burn a
 
 ## Live Demo
 
-> Deploy link goes here after Vercel deployment
+> https://wildfire-dashboard-alpha.vercel.app/
 
 ---
 
@@ -131,6 +131,9 @@ wildfire-dashboard/
 ├── index.html
 ├── package.json
 ├── vite.config.js
+├── clean_data.py                # Data processing and uploading script
+├── analysis.py                  # Sample data querying script
+├── geo_reference.csv            # Utilized by clean_data.py
 └── .env                         # Not committed to git
 ```
 
