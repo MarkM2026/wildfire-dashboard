@@ -1,0 +1,38 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  padding-bottom: 32px;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;  /* ← adds gap between bar and pie, replaces 0 */
+  margin-top: 24px;
+  align-items: start; /* ← prevents stretching to match neighbor height */
+}
+
+.charts-grid__full {
+  grid-column: span 2;
+}
+
+.charts-grid__half {
+  grid-column: span 1;
+}
+
+.charts-grid__half--stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .charts-grid__half {
+    grid-column: span 2;
+  }
+}

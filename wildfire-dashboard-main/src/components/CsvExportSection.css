@@ -1,0 +1,105 @@
+.csv-section {
+  margin-top: 20px;
+}
+
+.csv-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.csv-icon {
+  font-size: 2.25rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.csv-text {
+  flex: 1;
+  min-width: 200px;
+}
+
+.csv-text .section-subtitle {
+  margin-bottom: 0;
+}
+
+.csv-action {
+  flex-shrink: 0;
+}
+
+.csv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 2px 8px rgba(244, 81, 30, 0.3);
+}
+
+.csv-btn:hover {
+  background: var(--fire-600);
+  box-shadow: 0 4px 16px rgba(244, 81, 30, 0.4);
+  transform: translateY(-1px);
+}
+
+.csv-btn:active {
+  transform: translateY(0);
+}
+
+.csv-progress-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 200px;
+}
+
+.csv-progress-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.csv-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--fire-200));
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.csv-progress-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.csv-done {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.csv-done__text {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+@media (max-width: 640px) {
+  .csv-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
